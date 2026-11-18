@@ -2940,7 +2940,7 @@ public class ServiFacilApp extends JFrame implements Tema {
     // ---- Cliente: ao solicitar orçamento, a solicitação vai para os profissionais compatíveis ----
     private boolean registrarSolicitacaoDoCliente() {
         if (usuarioLogado == null) return false;
-        if (SolicitacaoDAO.contarAbertas(usuarioLogado.id) >= SolicitacaoDAO.LIMITE_ABERTOS) {
+        if (SolicitacaoDAO.LIMITE_ABERTOS > 0 && SolicitacaoDAO.contarAbertas(usuarioLogado.id) >= SolicitacaoDAO.LIMITE_ABERTOS) {
             JOptionPane.showMessageDialog(this, "Você já tem " + SolicitacaoDAO.LIMITE_ABERTOS + " pedidos abertos.\n"
                     + "Cancele ou conclua algum em Meus serviços antes de abrir outro.", "Limite de pedidos", JOptionPane.INFORMATION_MESSAGE);
             return false;

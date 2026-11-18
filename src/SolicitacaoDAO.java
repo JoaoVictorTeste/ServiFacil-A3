@@ -806,7 +806,8 @@ public class SolicitacaoDAO {
     // ------------------------------------------------------------------
     // VÁRIOS PEDIDOS ABERTOS: contar, cancelar e editar
     // ------------------------------------------------------------------
-    public static final int LIMITE_ABERTOS = 5;
+    /** Máximo de pedidos abertos por cliente. 0 = sem limite (o cliente pode solicitar quantos serviços quiser). */
+    public static final int LIMITE_ABERTOS = 0;
 
     public static int contarAbertas(int clienteId) {
         try (Connection c = DatabaseHelper.conectar();
