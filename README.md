@@ -17,6 +17,16 @@
 </div>
 ---
 
+<br>
+
+**Profissional:**
+
+<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/dfa333c2-a0a3-4f9a-bd0d-5a4924064550" />
+
+
+</div>
+---
+
 ## 📖 Sobre
 
 O **ServiFácil** aproxima quem precisa de um serviço (pintura, elétrica, reparos e mais) de profissionais autônomos da própria região. O cliente pede, recebe orçamentos, conversa pelo chat e escolhe o melhor. O pagamento fica retido e só é liberado quando o serviço é concluído. No fim, o cliente avalia o profissional.
