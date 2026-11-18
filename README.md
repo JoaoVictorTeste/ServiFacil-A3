@@ -10,12 +10,11 @@
 
 <br>
 
-Cliente:
-![Tela do ServiFácil](<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/53e78aac-1ade-45e8-b88f-cc7424e17cd4" />
-)
+**Cliente:**
+
+<img width="1918" height="1028" alt="Tela do ServiFácil" src="https://github.com/user-attachments/assets/53e78aac-1ade-45e8-b88f-cc7424e17cd4" />
 
 </div>
-
 ---
 
 ## 📖 Sobre
