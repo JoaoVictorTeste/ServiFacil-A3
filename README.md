@@ -10,7 +10,9 @@
 
 <br>
 
-![Tela do ServiFácil](docs/screenshot.png)
+Cliente:
+![Tela do ServiFácil](<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/53e78aac-1ade-45e8-b88f-cc7424e17cd4" />
+)
 
 </div>
 
