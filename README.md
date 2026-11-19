@@ -72,4 +72,4 @@ Java 17 · Swing e Java 2D · PostgreSQL · JDBC (DAO) · HikariCP · Maven · T
 - **Integrante 2** - [@FelipePedrasMalaquias](https://github.com/FelipePedrasMalaquias)
 - **Integrante 3** - [@Bernardomachadoc](https://github.com/Bernardomachadoc)
 - **Integrante 4** - [@kngoat](https://github.com/KnGoat)
-- **Integrante 5** - [@farleyNunes](https://github.com/usuario5)
+- **Integrante 5** - [@FNunesp](https://github.com/FNunesp)
